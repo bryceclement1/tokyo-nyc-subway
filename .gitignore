@@ -1,0 +1,7 @@
+# outputs & local DB
+*.duckdb
+*.duckdb.wal
+*.tmp
+
+# macOS
+.DS_Store

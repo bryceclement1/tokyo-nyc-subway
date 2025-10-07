@@ -1,0 +1,77 @@
+@id,name,name:en,operator,network,route
+443259,都営新宿線 : 本八幡→新宿,Shinjuku Line (Motoyawata --> Shinjuku),東京都交通局,都営地下鉄,subway
+443269,東京メトロ有楽町線 : 和光市→新木場,Tokyo Metro Yūrakuchō Line (Wakoshi --> Shin-kiba),Tokyo Metro,東京メトロ,subway
+443272,東京メトロ日比谷線 : 中目黒→北千住,Tokyo Metro Hibiya Line (Naka-meguro --> Kita-Senju),東京地下鉄,東京メトロ,subway
+443279,東京メトロ半蔵門線 : 渋谷→押上,Tokyo Metro Hanzōmon Line (Shibuya --> Oshiage),Tokyo Metro,東京メトロ,subway
+443281,東京メトロ銀座線 : 浅草→渋谷,Tokyo Metro Ginza Line (Asakusa --> Shibuya),東京地下鉄,東京メトロ,subway
+443282,東京メトロ丸ノ内線 : 荻窪→池袋,Marunouchi Line (Ogikubo --> Ikebukuro),東京地下鉄,東京メトロ,subway
+443284,千代田線 (代々木上原->綾瀬),Tokyo Metro Chiyoda Line (Yoyogi-Uehara -> Ayase),東京地下鉄,東京メトロ,subway
+443286,都営三田線 : 目黒→西高島平,Toei Mita Line (Meguro --> Nishi-takashimadaira),東京都交通局,都営地下鉄,subway
+2790323,東京メトロ千代田線 : 北綾瀬→綾瀬,Tokyo Metro Chiyoda Line (Kita-ayase → Ayase),Tokyo Metro,東京メトロ,subway
+3159234,エアポート快特 成田空港駅->羽田空港第1・第2ターミナル駅,Airport limited express (Narita Airport Station->Haneda Airport Terminal 1・2 Station),京浜急行電鉄;東京都交通局,都営地下鉄,subway
+3302734,都営浅草線 : 西馬込→押上,Toei Asakusa Line (Nishi-magome --> Oshiage),東京都交通局,都営地下鉄,subway
+3340253,京浜電鉄 - 都営浅草線快特 - 京成成田空港アクセス (羽田空港 → 浅草 → 成田空港),Keikyu & Toei Asakusa Limited Express & Keisei Oshiage / Sky Access Express (Haneda Airport → Asakusa → Narita Airport),京成電鉄,京成;都営地下鉄,subway
+3355612,都営大江戸線 : 光が丘→都庁前,Oedo Line (Hikarigaoka --> Tochomae),東京都交通局,都営地下鉄,subway
+5371620,東京メトロ東西線 各駅停車 : 中野→西船橋,Tokyo Metro Tōzai Line Local: Nakano => Nishi-Funabashi,東京地下鉄,東京メトロ,subway
+5375678,東京メトロ副都心線 : 和光市→渋谷,Tokyo Metro Fukutoshin Line (Wakoshi --> Shibuya),Tokyo Metro,東京メトロ,subway
+5376317,東京地下鉄の直通運転 - 常磐線,Tokyo Metro - Joban Local Bypass Line (southbound through service),東日本旅客鉄道;東京地下鉄,東京メトロ;JR,subway
+7002081,埼玉高速鉄道線（赤羽岩淵⇒浦和美園）,Saitama Rapid Railway Line (Akabane-Iwabuchi -> Urawa-Misono),埼玉高速鉄道,埼玉高速鉄道線,subway
+7730199,東京メトロ南北線 : 目黒→ 赤羽岩淵,Tokyo Metro Namboku Line (Meguro --> Akabane-iwabuchi),東京メトロ,東京メトロ,subway
+8015930,東京メトロ丸ノ内線 : 中野坂上→方南町,Marunouchi Line (Nakano-sakaue --> Honancho),東京地下鉄,東京メトロ,subway
+8015931,東京メトロ丸ノ内線 : 方南町→中野坂上,Marunouchi Line (Honancho --> Nakano-sakaue),東京地下鉄,東京メトロ,subway
+8015932,東京メトロ丸ノ内線 : 池袋→荻窪,Marunouchi Line (Ikebukuro --> Ogikubo),東京地下鉄,東京メトロ,subway
+8019849,都営浅草線 : 押上→西馬込,Toei Asakusa Line (Oshiage --> Nishi-magome),東京都交通局,都営地下鉄,subway
+8019858,都営新宿線 : 新宿→本八幡,Shinjuku Line (Shinjuku --> Motoyawata),東京都交通局,都営地下鉄,subway
+8019883,都営大江戸線 : 都庁前→光が丘,Oedo Line (Tochomae --> Hikarigaoka),東京都交通局,都営地下鉄,subway
+8019910,都営三田線 : 西高島平→目黒,Toei Mita Line (Nishi-takashimadaira --> Meguro),東京都交通局,都営地下鉄,subway
+8026050,千代田線 (綾瀬->代々木上原),Tokyo Metro Chiyoda Line (Ayase->Yoyogi-Uehara),東京地下鉄,東京メトロ,subway
+8026053,東京メトロ千代田線 : 綾瀬→北綾瀬,Tokyo Metro Chiyoda Line (Ayase → Kita-ayase),Tokyo Metro,東京メトロ,subway
+8026070,東京メトロ南北線 : 赤羽岩淵→目黒,Tokyo Metro Namboku Line (Akabane-iwabuchi --> Meguro),東京メトロ,東京メトロ,subway
+8026074,東京メトロ銀座線 : 渋谷→浅草,Tokyo Metro Ginza Line (Shibuya --> Asakusa),東京地下鉄,東京メトロ,subway
+8026141,東京メトロ東西線 各駅停車 : 西船橋→中野,Tokyo Metro Tōzai Line Local: Nishi-Funabashi => Nakano,東京地下鉄,東京メトロ,subway
+8026155,東京メトロ日比谷線 : 北千住→中目黒,Tokyo Metro Hibiya Line (Kita-Senju --> Naka-meguro),東京地下鉄,東京メトロ,subway
+8026159,東京メトロ半蔵門線 : 押上→渋谷,Tokyo Metro Hanzōmon Line (Oshiage --> Shibuya),東京地下鉄,東京メトロ,subway
+8026168,東京メトロ副都心線 : 渋谷→和光市,Tokyo Metro Fukutoshin Line (Shibuya --> Wakoshi),Tokyo Metro,東京メトロ,subway
+8391468,東京地下鉄の直通運転 - 常磐線,Tokyo Metro - Joban Local Bypass Line (Northbound through service),東日本旅客鉄道;東京地下鉄,東京メトロ;JR,subway
+9336149,埼玉高速鉄道線（浦和美園⇒赤羽岩淵）,Saitama Rapid Railway Line (Urawa-Misono->Akabane-Iwabuchi),埼玉高速鉄道,埼玉高速鉄道線,subway
+9393678,S-Train (Weekdays),,西武鉄道株式会社,S-Train,subway
+9434683,エアポート快特 羽田空港第1・第2ターミナル駅->成田空港駅,Airport limited express (Haneda Airport Terminal 1・2 Station->Narita Airport Station),東京都交通局,都営地下鉄,subway
+9812331,東京メトロ東西線 快速 : 西船橋→中野,Tokyo Metro Tōzai Line Rapid: Nishi-Funabashi => Nakano,東京地下鉄,東京メトロ,subway
+9812332,東京メトロ東西線 快速 : 中野→西船橋,Tokyo Metro Tōzai Rapid Line (Nakano --> Nishi-Funabashi),東京地下鉄,東京メトロ,subway
+9973139,都営新宿線,Shinjuku Express Line (Shinjuku --> Motoyawata),東京都交通局,都営地下鉄,subway
+9973140,都営新宿線,Shinjuku Express Line (Motoyawata --> Shinjuku),東京都交通局,都営地下鉄,subway
+10023807,東京地下鉄-目黒線,Tokyo subway - Meguro Bypass Line (Hiyoshi -> Meguro),東急電鉄;東京地下鉄;東京都交通局,東京メトロ;都営地下鉄,subway
+10023808,東京地下鉄-目黒線,Tokyo subway - Meguro Bypass Line (Meguro -> Hiyoshi),東急電鉄;東京地下鉄;東京都交通局,東京メトロ;都営地下鉄,subway
+10025276,常磐緩行線 (綾瀬->取手),JR Joban Local Line (peak northbound route),東日本旅客鉄道,通勤五方面作戦,subway
+10025277,JR常磐緩行線,JR Joban Local Line (peak southbound route),東日本旅客鉄道,通勤五方面作戦,subway
+10025434,東京地下鉄の直通運転 - 東急田園都市線,Tokyo Metro - Denentoshi bypass line (Shibuya -> Chuo-Rinkan),東急電鉄;東京地下鉄,東急電鉄;東京メトロ,subway
+10025435,東京メトロ半蔵門線 - 東急田園都市線直通運転,Tokyo Metro - Denentoshi bypass line (Chuo-Rinkan -> Shibuya),東急電鉄;東京地下鉄,東急電鉄;東京メトロ,subway
+10025510,東京メトロ日比谷線 - 東武スカイツリーライン直通運転,"Tokyo Metro - Skytree Bypass Line (Hibiya, South->North)",,東京メトロ日比谷線;東武スカイツリーライン,subway
+10025511,東京メトロ日比谷線 - 東武スカイツリーライン直通運転,"Tokyo Metro - Skytree Bypass Line (Hibiya, North->South)",,東武スカイツリーライン;東京メトロ,subway
+10025573,東京地下鉄の直通運転 - スカイツリーライン,"Tokyo Metro - Skytree Bypass Line (Hanzomon, South->North)",東武鉄道;東京地下鉄,東武スカイツリーライン,subway
+10025574,東京地下鉄の直通運転 - スカイツリーライン,"Tokyo Metro - Skytree Bypass Line (Hanzomon, North->South)",東武鉄道;東京地下鉄,東武スカイツリーライン;東京メトロ,subway
+10032466,東京地下鉄の直通運転 - 東急東横線,Tokyo Metro - Toyoko Bypass Line: Yokohama => Shibuya,東急電鉄,東急電鉄,subway
+10032467,東京地下鉄の直通運転 - 東急東横線,Tokyo Metro - Toyoko Bypass Line: Shibuya => Yokohama,東急電鉄,東急電鉄,subway
+10036862,小田急電鉄 通勤準急,Tokyo Metro - Odawara Bypass Line (southbound),小田急電鉄;東京地下鉄,小田急電鉄;東京メトロ,subway
+10036863,小田急電鉄 千代田線直通列車,Tokyo Metro - Odawara Express Line (northbound),小田急電鉄;東京地下鉄,小田急電鉄;東京メトロ,subway
+10036878,東京地下鉄の直通運転 - 多摩線,Tokyo Metro - Mukōgaoka-Yuen Bypass Line (westbound),小田急電鉄;東京地下鉄,小田急電鉄;東京メトロ,subway
+10840434,東京メトロ東西線 通勤快速 : 西船橋→中野,Tokyo Metro Tōzai Line Commuter Rapid: Nishi-Funabashi => Nakano,東京地下鉄,東京メトロ,subway
+10927698,常磐緩行線,JR Joban Local Line (regular northbound route),東日本旅客鉄道,通勤五方面作戦,subway
+10927699,JR常磐緩行線 (我孫子->北千住),JR Joban Local Line (regular southbound route),東日本旅客鉄道,通勤五方面作戦,subway
+11371520,東京メトロ有楽町線 : 新木場→和光市,Tokyo Metro Yūrakuchō Line (Shin-kiba --> Wakoshi),Tokyo Metro,東京メトロ,subway
+11561062,京浜電鉄 - 都営浅草線快特 - 京成成田空港アクセス (成田空港 → 浅草 → 羽田空港),Keikyu & Toei Asakusa Limited Express & Keisei Oshiage / Sky Access Express (Narita Airport → Asakusa → Haneda Airport),京成電鉄,京成;都営地下鉄,subway
+12184302,東京メトロ半蔵門線 - 東急田園都市線直通運転,Tokyo Metro - Denentoshi bypass line (Shibuya -> Chuo-Rinkan),東急電鉄;東京地下鉄,東急電鉄;東京メトロ,subway
+12184335,東京メトロ半蔵門線 - 東急田園都市線直通運転,Tokyo Metro - Denentoshi bypass line (Shibuya -> Chuo-Rinkan),東急電鉄;東京地下鉄,東急電鉄;東京メトロ,subway
+12184336,東京メトロ半蔵門線 - 東急田園都市線直通運転,Tokyo Metro - Denentoshi bypass line (Chuo-Rinkan -> Shibuya),東急電鉄;東京地下鉄,東急電鉄;東京メトロ,subway
+12185778,東京メトロ半蔵門線 - 東急田園都市線 - 東武スカイツリーライン直通運転,Tokyo Metro - Denentoshi bypass line (Chuo-Rinkan -> Shibuya),東急電鉄;東京地下鉄;東武鉄道,東急電鉄;東京メトロ;東武鉄道,subway
+12185878,東京メトロ半蔵門線 - 東急田園都市線 - 東武スカイツリーライン直通運転,Tokyo Metro - Denentoshi bypass line (Shibuya -> Chuo-Rinkan),東急電鉄;東京地下鉄;東武鉄道,東急電鉄;東京メトロ;東武鉄道,subway
+12248124,東武東上線 - 副都心線 - 東急東横線・みなとみらい線 直通運転,,東武鉄道;東京メトロ;東急電鉄;横浜高速鉄道,,subway
+12248576,東武東上線 - 副都心線 - 東急東横線・みなとみらい線 直通運転,,東武鉄道;東京メトロ;東急電鉄;横浜高速鉄道,,subway
+12250433,東京地下鉄の直通運転 - 副都心線,Tokyo Metro Fukutoshin Line (Shibuya --> Wakoshi),Tokyo Metro,東京メトロ,subway
+12250868,東京地下鉄の直通運転 - 副都心線,Tokyo Metro Fukutoshin Line (Shibuya --> Wakoshi),Tokyo Metro,東京メトロ,subway
+12250869,東京地下鉄の直通運転 - 西武池袋線,Yurakucho-Ikebukuro Line (eastbound),西武鉄道;東京地下鉄,西武鉄道,subway
+12250870,東京地下鉄の直通運転 - 西武池袋線,Yurakucho-Ikebukuro Line (westbound),西武鉄道;東京地下鉄,西武鉄道,subway
+12250871,東京地下鉄の直通運転 - 西武有楽町線,Seibu Yurakucho Line (westbound),,池袋線系統,subway
+12250872,東京地下鉄の直通運転 - 副都心線 : 小竹向原→渋谷,Tokyo Metro Fukutoshin Line (Wakoshi --> Shibuya),Tokyo Metro,東京メトロ,subway
+12250873,東京地下鉄の直通運転 - 西武有楽町線,Seibu Yurakucho Line (eastbound),,池袋線系統,subway
+12250875,西武池袋線 - 西武有楽町線 - 副都心線 - 東横線・みなとみらい線 直通運転,,西武鉄道;東京地下鉄;東急電鉄;横浜高速鉄道,,subway
